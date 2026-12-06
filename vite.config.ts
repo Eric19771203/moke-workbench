@@ -3,6 +3,9 @@ import path from 'node:path'
 import react from '@vitejs/plugin-react'
 import { defineConfig, type Plugin } from 'vite'
 
+/** Project site: https://eric19771203.github.io/moke-workbench/ */
+const PAGES_BASE = '/moke-workbench/'
+
 const INDEX_DIR = '/workspace/moke-knowledge/index'
 
 const FILES: Record<string, string> = {
@@ -10,6 +13,21 @@ const FILES: Record<string, string> = {
   '/api/knowledge/categories.json': path.join(INDEX_DIR, 'categories.json'),
 }
 
+function requestPath(url: string | undefined): string {
+  const pathOnly = (url ?? '').split('?')[0] ?? ''
+  const prefix = PAGES_BASE.replace(/\/$/, '')
+  if (pathOnly === prefix || pathOnly.startsWith(`${prefix}/`)) {
+    const stripped = pathOnly.slice(prefix.length)
+    return stripped.startsWith('/') ? stripped : `/${stripped}`
+  }
+  return pathOnly
+}
+
+/**
+ * Dev and preview prefer the local knowledge index when that directory exists.
+ * If it does not, the request falls through to the snapshot in public/api/knowledge/.
+ * The production build never reads INDEX_DIR; Vite copies the snapshot into dist.
+ */
 function knowledgeIndexPlugin(): Plugin {
   function serve(
     req: { url?: string },
@@ -20,16 +38,9 @@ function knowledgeIndexPlugin(): Plugin {
     },
     next: () => void,
   ) {
-    const url = (req.url ?? '').split('?')[0] ?? ''
-    const file = FILES[url]
-    if (!file) {
+    const file = FILES[requestPath(req.url)]
+    if (!file || !fs.existsSync(file)) {
       next()
-      return
-    }
-    if (!fs.existsSync(file)) {
-      res.statusCode = 404
-      res.setHeader('Content-Type', 'application/json; charset=utf-8')
-      res.end(JSON.stringify({ error: '知识库索引未找到', path: file }))
       return
     }
     res.setHeader('Content-Type', 'application/json; charset=utf-8')
@@ -48,7 +59,9 @@ function knowledgeIndexPlugin(): Plugin {
   }
 }
 
-export default defineConfig({
+export default defineConfig(({ command, isPreview }) => ({
+  // `vite` stays at /. `vite build` and `vite preview` use the Pages subpath.
+  base: command === 'build' || isPreview ? PAGES_BASE : '/',
   plugins: [react(), knowledgeIndexPlugin()],
   server: {
     host: '0.0.0.0',
@@ -60,4 +73,4 @@ export default defineConfig({
     port: 4173,
     strictPort: true,
   },
-})
+}))

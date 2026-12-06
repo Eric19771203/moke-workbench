@@ -1,7 +1,13 @@
 import type { KnowledgeCategory, KnowledgeSkill, WorkNode } from '../types'
 
+/** Respects Vite `base` (`/` in dev, `/moke-workbench/` on GitHub Pages). */
+function knowledgeUrl(name: string): string {
+  const base = import.meta.env.BASE_URL
+  return `${base}api/knowledge/${name}`
+}
+
 export async function fetchSkills(): Promise<KnowledgeSkill[]> {
-  const res = await fetch('/api/knowledge/skills.json')
+  const res = await fetch(knowledgeUrl('skills.json'))
   if (!res.ok) {
     throw new Error(`无法读取本地 Skill 索引（${res.status}）`)
   }
@@ -9,7 +15,7 @@ export async function fetchSkills(): Promise<KnowledgeSkill[]> {
 }
 
 export async function fetchCategories(): Promise<Record<string, KnowledgeCategory>> {
-  const res = await fetch('/api/knowledge/categories.json')
+  const res = await fetch(knowledgeUrl('categories.json'))
   if (!res.ok) {
     throw new Error(`无法读取分类索引（${res.status}）`)
   }
