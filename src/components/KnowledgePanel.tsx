@@ -51,7 +51,8 @@ export function KnowledgePanel() {
   return (
     <div className="panel-body">
       <p className="callout">
-        本地只读检索 <code>/workspace/moke-knowledge/index/skills.json</code>。不安装、不执行任何 Skill 包。
+        只读检索 Skill 索引。已发布站点使用仓库内快照；本机存在{' '}
+        <code>/workspace/moke-knowledge/index/</code> 时，开发与预览优先读该目录。不安装、不执行任何 Skill 包。
         MCP 校验（search_materials → get_material 锁定 version）第一期尚未接入，调用仍走现有助手。
       </p>
       {error && <p className="form-error">{error}</p>}

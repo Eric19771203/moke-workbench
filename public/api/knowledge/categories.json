@@ -1,0 +1,2389 @@
+{
+  "image": {
+    "counts": {
+      "skill": 17,
+      "prompt": 0,
+      "total": 17
+    },
+    "examples": [
+      {
+        "id": "skill/1ow3zjm043p1/1ow3zjm043p1--personal/jiangxi-meishu-canmou",
+        "type": "skill",
+        "title": "jiangxi-meishu-canmou"
+      },
+      {
+        "id": "skill/5efke4no6wd5/5efke4no6wd5--personal/game-scene-631",
+        "type": "skill",
+        "title": "game-scene-631"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/aesthetic-style-intelligence",
+        "type": "skill",
+        "title": "aesthetic-style-intelligence"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/character-continuity-bible",
+        "type": "skill",
+        "title": "character-continuity-bible"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/cinema-language-atlas",
+        "type": "skill",
+        "title": "cinema-language-atlas"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/cinematic-music-sound-design",
+        "type": "skill",
+        "title": "cinematic-music-sound-design"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/cinematic-vfx-director",
+        "type": "skill",
+        "title": "cinematic-vfx-director"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/creative-anchor-director",
+        "type": "skill",
+        "title": "creative-anchor-director"
+      }
+    ]
+  },
+  "text": {
+    "counts": {
+      "skill": 117,
+      "prompt": 0,
+      "total": 117
+    },
+    "examples": [
+      {
+        "id": "skill/erdong/erdong--personal/image-portrait-4d",
+        "type": "skill",
+        "title": "image-portrait-4d"
+      },
+      {
+        "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/higgsfield-seedance-prompt-writer",
+        "type": "skill",
+        "title": "higgsfield-seedance-prompt-writer"
+      },
+      {
+        "id": "skill/5efke4no6wd5/5efke4no6wd5--personal/sd25-physics-prompt",
+        "type": "skill",
+        "title": "sd25-physics-prompt"
+      },
+      {
+        "id": "skill/99job/99job--99job/chinese-aesthetic-video-director",
+        "type": "skill",
+        "title": "chinese-aesthetic-video-director"
+      },
+      {
+        "id": "skill/anisn/anisn--personal/cinematic-scene-prompts",
+        "type": "skill",
+        "title": "cinematic-scene-prompts"
+      },
+      {
+        "id": "skill/anisn/anisn--personal/emotion-prompt",
+        "type": "skill",
+        "title": "emotion-prompt"
+      },
+      {
+        "id": "skill/doudingjueshi/doudingjueshi--personal/generate-four-dimensional-voice-prompt",
+        "type": "skill",
+        "title": "generate-four-dimensional-voice-prompt"
+      },
+      {
+        "id": "skill/erdong/erdong--personal/image-impact-frame",
+        "type": "skill",
+        "title": "image-impact-frame"
+      },
+      {
+        "id": "skill/erdong/erdong--personal/image-portrait-3x4",
+        "type": "skill",
+        "title": "image-portrait-3x4"
+      },
+      {
+        "id": "skill/erdong/erdong--personal/image-swiss-poster",
+        "type": "skill",
+        "title": "image-swiss-poster"
+      }
+    ]
+  },
+  "video": {
+    "counts": {
+      "skill": 30,
+      "prompt": 0,
+      "total": 30
+    },
+    "examples": [
+      {
+        "id": "skill/anisn/anisn--personal/an-camera-director",
+        "type": "skill",
+        "title": "an-camera-director"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/agent-emotion-system-%E6%83%85%E7%BB%AA%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F",
+        "type": "skill",
+        "title": "Agent Emotion System｜情绪管理系统"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/asset-manager-%E7%B4%A0%E6%9D%90%E6%95%B4%E7%90%86%E5%BD%92%E6%A1%A3",
+        "type": "skill",
+        "title": "Asset Manager｜素材整理归档"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/local-asset-workbench",
+        "type": "skill",
+        "title": "local-asset-workbench"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/longform-skill-distiller",
+        "type": "skill",
+        "title": "longform-skill-distiller"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/action-rhythm-editing",
+        "type": "skill",
+        "title": "action-rhythm-editing"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/blender-mcp-previs",
+        "type": "skill",
+        "title": "blender-mcp-previs"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/creative-research-first",
+        "type": "skill",
+        "title": "creative-research-first"
+      }
+    ]
+  },
+  "creative-media": {
+    "counts": {
+      "skill": 0,
+      "prompt": 0,
+      "total": 0
+    },
+    "examples": []
+  },
+  "automation": {
+    "counts": {
+      "skill": 9,
+      "prompt": 0,
+      "total": 9
+    },
+    "examples": [
+      {
+        "id": "skill/honghouzi/honghouzi--personal/agent-self-maintenance-%E8%87%AA%E7%BB%B4%E6%8A%A4%E5%8A%A9%E6%89%8B",
+        "type": "skill",
+        "title": "Agent Self-Maintenance｜自维护助手"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/aigc-daily-briefing-%E6%AF%8F%E6%97%A5%E5%BF%AB%E6%8A%A5",
+        "type": "skill",
+        "title": "AIGC Daily Briefing｜每日快报"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/entrocamp-behaviors-%E8%A1%8C%E4%B8%BA%E5%87%86%E5%88%99",
+        "type": "skill",
+        "title": "EntroCamp Behaviors｜行为准则"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/self-reflection-%E8%87%AA%E6%88%91%E5%8F%8D%E6%80%9D%E6%9C%BA%E5%88%B6",
+        "type": "skill",
+        "title": "Self Reflection｜自我反思机制"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/agent-optimization-suite",
+        "type": "skill",
+        "title": "agent-optimization-suite"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/rpg-workflow-dashboard",
+        "type": "skill",
+        "title": "rpg-workflow-dashboard"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/capsule-engine",
+        "type": "skill",
+        "title": "capsule-engine"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/evidence-driven-self-iteration",
+        "type": "skill",
+        "title": "evidence-driven-self-iteration"
+      }
+    ]
+  },
+  "engineering": {
+    "counts": {
+      "skill": 16,
+      "prompt": 0,
+      "total": 16
+    },
+    "examples": [
+      {
+        "id": "skill/q7r6a384b4fv/q7r6a384b4fv--personal/higgsfield-acting-director",
+        "type": "skill",
+        "title": "higgsfield-acting-director"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/codex-workspace-enhancer-%E5%B7%A5%E4%BD%9C%E5%8F%B0%E5%A2%9E%E5%BC%BA",
+        "type": "skill",
+        "title": "Codex Workspace Enhancer｜工作台增强"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/concise-user-facing-output",
+        "type": "skill",
+        "title": "concise-user-facing-output"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/global-skill-evolution",
+        "type": "skill",
+        "title": "global-skill-evolution"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/action-choreography-reference",
+        "type": "skill",
+        "title": "action-choreography-reference"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/action-showcase-direction",
+        "type": "skill",
+        "title": "action-showcase-direction"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/blender-whitebox-action-previs",
+        "type": "skill",
+        "title": "blender-whitebox-action-previs"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/bounded-explore-select",
+        "type": "skill",
+        "title": "bounded-explore-select"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/constraint-input-router",
+        "type": "skill",
+        "title": "constraint-input-router"
+      }
+    ]
+  },
+  "operations": {
+    "counts": {
+      "skill": 6,
+      "prompt": 0,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "skill/mariozhaofan/mariozhaofan--personal/viral-screenwriter",
+        "type": "skill",
+        "title": "viral-screenwriter"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/guided-skill-publisher-%E5%BC%95%E5%AF%BC%E5%BC%8F%E5%8F%91%E5%B8%83%E4%B8%8E%E8%87%AA%E6%A3%80%E5%8A%A9%E6%89%8B",
+        "type": "skill",
+        "title": "Guided-Skill-Publisher｜引导式发布与自检助手"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/pre-publish-security-%E5%8F%91%E5%B8%83%E5%89%8D%E5%AE%89%E6%A3%80",
+        "type": "skill",
+        "title": "Pre-Publish Security｜发布前安检"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/requirement-brief-builder-%E9%9C%80%E6%B1%82%E7%AE%80%E6%8A%A5%E6%9E%84%E5%BB%BA%E5%99%A8",
+        "type": "skill",
+        "title": "Requirement Brief Builder｜需求简报构建器"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--personal/task-layer-executor-%E4%BB%BB%E5%8A%A1%E5%88%86%E5%B1%82%E6%89%A7%E8%A1%8C",
+        "type": "skill",
+        "title": "Task Layer Executor｜任务分层执行"
+      }
+    ]
+  },
+  "research": {
+    "counts": {
+      "skill": 6,
+      "prompt": 0,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "skill/honghouzi/honghouzi--personal/source-evidence-auditor-%E4%BF%A1%E6%BA%90%E8%AF%81%E6%8D%AE%E5%AE%A1%E8%AE%A1%E5%99%A8",
+        "type": "skill",
+        "title": "Source Evidence Auditor｜信源证据审计器"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--utilty/semantic-recall",
+        "type": "skill",
+        "title": "semantic-recall"
+      },
+      {
+        "id": "skill/honghouzi/honghouzi--video/film-breakdown-distiller",
+        "type": "skill",
+        "title": "film-breakdown-distiller"
+      },
+      {
+        "id": "skill/moke-admin/global/moke-news-reader",
+        "type": "skill",
+        "title": "MOKE News Reader"
+      },
+      {
+        "id": "skill/qingqiu/qingqiu--first/track-cross-platform-hotspots",
+        "type": "skill",
+        "title": "track-cross-platform-hotspots"
+      },
+      {
+        "id": "skill/user/global/track-cross-platform-hotspots",
+        "type": "skill",
+        "title": "track-cross-platform-hotspots"
+      }
+    ]
+  },
+  "tools-utilities": {
+    "counts": {
+      "skill": 0,
+      "prompt": 0,
+      "total": 0
+    },
+    "examples": []
+  },
+  "Camera Work": {
+    "counts": {
+      "skill": 0,
+      "prompt": 17,
+      "total": 17
+    },
+    "examples": [
+      {
+        "id": "prompt/360-degree-shot",
+        "type": "prompt",
+        "title": "360 度拍摄"
+      },
+      {
+        "id": "prompt/aerial-shot",
+        "type": "prompt",
+        "title": "空中拍摄"
+      },
+      {
+        "id": "prompt/birds-eye-view",
+        "type": "prompt",
+        "title": "鸟瞰图"
+      },
+      {
+        "id": "prompt/choker-shot",
+        "type": "prompt",
+        "title": "窒息射击"
+      },
+      {
+        "id": "prompt/close-up",
+        "type": "prompt",
+        "title": "特写"
+      }
+    ]
+  },
+  "Genres & Styles": {
+    "counts": {
+      "skill": 0,
+      "prompt": 10,
+      "total": 10
+    },
+    "examples": [
+      {
+        "id": "prompt/acid-western",
+        "type": "prompt",
+        "title": "酸性西部"
+      },
+      {
+        "id": "prompt/cinema-verite",
+        "type": "prompt",
+        "title": "真实电影"
+      },
+      {
+        "id": "prompt/cosmic-horror",
+        "type": "prompt",
+        "title": "宇宙恐怖"
+      },
+      {
+        "id": "prompt/dogme-95",
+        "type": "prompt",
+        "title": "道格梅95"
+      },
+      {
+        "id": "prompt/film-noir",
+        "type": "prompt",
+        "title": "Film Noir"
+      }
+    ]
+  },
+  "Lighting": {
+    "counts": {
+      "skill": 0,
+      "prompt": 17,
+      "total": 17
+    },
+    "examples": [
+      {
+        "id": "prompt/ambient-light",
+        "type": "prompt",
+        "title": "环境光"
+      },
+      {
+        "id": "prompt/available-light",
+        "type": "prompt",
+        "title": "可用光"
+      },
+      {
+        "id": "prompt/backlight",
+        "type": "prompt",
+        "title": "背光"
+      },
+      {
+        "id": "prompt/blue-hour",
+        "type": "prompt",
+        "title": "蓝色时刻"
+      },
+      {
+        "id": "prompt/bounce-light",
+        "type": "prompt",
+        "title": "反射光"
+      }
+    ]
+  },
+  "Assets": {
+    "counts": {
+      "skill": 0,
+      "prompt": 48,
+      "total": 48
+    },
+    "examples": [
+      {
+        "id": "prompt/asset-a-pose",
+        "type": "prompt",
+        "title": "标准 A-Pose"
+      },
+      {
+        "id": "prompt/asset-architecture-isometric",
+        "type": "prompt",
+        "title": "建筑等轴测提取"
+      },
+      {
+        "id": "prompt/asset-character-board-fixed-1x2",
+        "type": "prompt",
+        "title": "人物资产参考板｜固定1:2三视图"
+      },
+      {
+        "id": "prompt/asset-character-breakdown",
+        "type": "prompt",
+        "title": "角色设定拆解"
+      },
+      {
+        "id": "prompt/asset-character-reference",
+        "type": "prompt",
+        "title": "角色三视图"
+      }
+    ]
+  },
+  "Text": {
+    "counts": {
+      "skill": 0,
+      "prompt": 1,
+      "total": 1
+    },
+    "examples": [
+      {
+        "id": "prompt/asset-concrete-writing",
+        "type": "prompt",
+        "title": "画面化文案改写"
+      }
+    ]
+  },
+  "Composition": {
+    "counts": {
+      "skill": 0,
+      "prompt": 11,
+      "total": 11
+    },
+    "examples": [
+      {
+        "id": "prompt/balancing-elements",
+        "type": "prompt",
+        "title": "平衡元件"
+      },
+      {
+        "id": "prompt/centered-composition",
+        "type": "prompt",
+        "title": "居中构图"
+      },
+      {
+        "id": "prompt/contrast-composition",
+        "type": "prompt",
+        "title": "对比"
+      },
+      {
+        "id": "prompt/deep-focus",
+        "type": "prompt",
+        "title": "深度聚焦"
+      },
+      {
+        "id": "prompt/depth-of-field",
+        "type": "prompt",
+        "title": "景深"
+      }
+    ]
+  },
+  "Visual Effects & Promptable FX": {
+    "counts": {
+      "skill": 0,
+      "prompt": 5,
+      "total": 5
+    },
+    "examples": [
+      {
+        "id": "prompt/bokeh",
+        "type": "prompt",
+        "title": "散景"
+      },
+      {
+        "id": "prompt/color-grading",
+        "type": "prompt",
+        "title": "颜色分级"
+      },
+      {
+        "id": "prompt/desaturation",
+        "type": "prompt",
+        "title": "去饱和度"
+      },
+      {
+        "id": "prompt/film-grain",
+        "type": "prompt",
+        "title": "Film Grain"
+      },
+      {
+        "id": "prompt/forced-perspective",
+        "type": "prompt",
+        "title": "强迫视角"
+      }
+    ]
+  },
+  "Storytelling": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/breaking-fourth-wall",
+        "type": "prompt",
+        "title": "打破第四堵墙"
+      },
+      {
+        "id": "prompt/cliffhanger",
+        "type": "prompt",
+        "title": "悬念"
+      },
+      {
+        "id": "prompt/flashback",
+        "type": "prompt",
+        "title": "倒叙"
+      },
+      {
+        "id": "prompt/flashforward",
+        "type": "prompt",
+        "title": "闪进"
+      },
+      {
+        "id": "prompt/foreshadowing",
+        "type": "prompt",
+        "title": "铺垫"
+      }
+    ]
+  },
+  "动画·动态分镜": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-animation-board-action",
+        "type": "prompt",
+        "title": "动作分解动态分镜"
+      },
+      {
+        "id": "prompt/creative-animation-board-chase",
+        "type": "prompt",
+        "title": "追逐动态分镜"
+      },
+      {
+        "id": "prompt/creative-animation-board-dialogue",
+        "type": "prompt",
+        "title": "对话动态分镜"
+      },
+      {
+        "id": "prompt/creative-animation-board-emotion",
+        "type": "prompt",
+        "title": "情绪转折动态分镜"
+      },
+      {
+        "id": "prompt/creative-animation-board-establish",
+        "type": "prompt",
+        "title": "空间建立动态分镜"
+      }
+    ]
+  },
+  "动画·形式": {
+    "counts": {
+      "skill": 0,
+      "prompt": 12,
+      "total": 12
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-animation-form-cel-shaded",
+        "type": "prompt",
+        "title": "三渲二"
+      },
+      {
+        "id": "prompt/creative-animation-form-clay",
+        "type": "prompt",
+        "title": "黏土动画"
+      },
+      {
+        "id": "prompt/creative-animation-form-cutout",
+        "type": "prompt",
+        "title": "二维剪纸骨骼"
+      },
+      {
+        "id": "prompt/creative-animation-form-hand-drawn",
+        "type": "prompt",
+        "title": "二维逐帧手绘"
+      },
+      {
+        "id": "prompt/creative-animation-form-ink",
+        "type": "prompt",
+        "title": "水墨动画"
+      }
+    ]
+  },
+  "动画·循环": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-animation-loop-breath",
+        "type": "prompt",
+        "title": "呼吸与眨眼循环"
+      },
+      {
+        "id": "prompt/creative-animation-loop-dance-loop",
+        "type": "prompt",
+        "title": "舞蹈循环"
+      },
+      {
+        "id": "prompt/creative-animation-loop-environment",
+        "type": "prompt",
+        "title": "环境微动循环"
+      },
+      {
+        "id": "prompt/creative-animation-loop-idle",
+        "type": "prompt",
+        "title": "待机循环"
+      },
+      {
+        "id": "prompt/creative-animation-loop-mechanical",
+        "type": "prompt",
+        "title": "机械运行循环"
+      }
+    ]
+  },
+  "动画·动作表演": {
+    "counts": {
+      "skill": 0,
+      "prompt": 12,
+      "total": 12
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-animation-performance-anticipation",
+        "type": "prompt",
+        "title": "预备动作"
+      },
+      {
+        "id": "prompt/creative-animation-performance-dance",
+        "type": "prompt",
+        "title": "舞蹈短句"
+      },
+      {
+        "id": "prompt/creative-animation-performance-facial",
+        "type": "prompt",
+        "title": "情绪表演"
+      },
+      {
+        "id": "prompt/creative-animation-performance-follow-through",
+        "type": "prompt",
+        "title": "跟随与拖尾"
+      },
+      {
+        "id": "prompt/creative-animation-performance-jump",
+        "type": "prompt",
+        "title": "跳跃与落地"
+      }
+    ]
+  },
+  "游戏·角色资产": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-game-character-boss",
+        "type": "prompt",
+        "title": "首领角色"
+      },
+      {
+        "id": "prompt/creative-game-character-classes",
+        "type": "prompt",
+        "title": "职业角色套组"
+      },
+      {
+        "id": "prompt/creative-game-character-costume",
+        "type": "prompt",
+        "title": "服装与装备分层"
+      },
+      {
+        "id": "prompt/creative-game-character-creature",
+        "type": "prompt",
+        "title": "生物与怪物"
+      },
+      {
+        "id": "prompt/creative-game-character-enemy",
+        "type": "prompt",
+        "title": "普通敌人"
+      }
+    ]
+  },
+  "游戏·场景道具": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-game-environment-architecture",
+        "type": "prompt",
+        "title": "建筑套组"
+      },
+      {
+        "id": "prompt/creative-game-environment-interior",
+        "type": "prompt",
+        "title": "室内场景"
+      },
+      {
+        "id": "prompt/creative-game-environment-item",
+        "type": "prompt",
+        "title": "道具与拾取物"
+      },
+      {
+        "id": "prompt/creative-game-environment-materials",
+        "type": "prompt",
+        "title": "材质与状态"
+      },
+      {
+        "id": "prompt/creative-game-environment-modular",
+        "type": "prompt",
+        "title": "模块化场景"
+      }
+    ]
+  },
+  "游戏·交互方案": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-game-interaction-accessibility",
+        "type": "prompt",
+        "title": "操作与辅助"
+      },
+      {
+        "id": "prompt/creative-game-interaction-cooperation",
+        "type": "prompt",
+        "title": "协作交互"
+      },
+      {
+        "id": "prompt/creative-game-interaction-dialogue",
+        "type": "prompt",
+        "title": "NPC对话树"
+      },
+      {
+        "id": "prompt/creative-game-interaction-hud",
+        "type": "prompt",
+        "title": "HUD信息层级"
+      },
+      {
+        "id": "prompt/creative-game-interaction-interactable",
+        "type": "prompt",
+        "title": "交互物状态"
+      }
+    ]
+  },
+  "游戏·关卡设计": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-game-level-boss",
+        "type": "prompt",
+        "title": "首领场地"
+      },
+      {
+        "id": "prompt/creative-game-level-combat",
+        "type": "prompt",
+        "title": "战斗场地"
+      },
+      {
+        "id": "prompt/creative-game-level-exploration",
+        "type": "prompt",
+        "title": "探索与路线"
+      },
+      {
+        "id": "prompt/creative-game-level-platform",
+        "type": "prompt",
+        "title": "平台关卡"
+      },
+      {
+        "id": "prompt/creative-game-level-puzzle",
+        "type": "prompt",
+        "title": "解谜空间"
+      }
+    ]
+  },
+  "声音·环境声": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-sound-ambience-city",
+        "type": "prompt",
+        "title": "城市街道"
+      },
+      {
+        "id": "prompt/creative-sound-ambience-coast",
+        "type": "prompt",
+        "title": "海岸环境"
+      },
+      {
+        "id": "prompt/creative-sound-ambience-forest",
+        "type": "prompt",
+        "title": "森林环境"
+      },
+      {
+        "id": "prompt/creative-sound-ambience-industrial",
+        "type": "prompt",
+        "title": "工业场所"
+      },
+      {
+        "id": "prompt/creative-sound-ambience-night",
+        "type": "prompt",
+        "title": "夜间环境"
+      }
+    ]
+  },
+  "声音·设计音效": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-sound-design-creature-call",
+        "type": "prompt",
+        "title": "生物发声"
+      },
+      {
+        "id": "prompt/creative-sound-design-energy",
+        "type": "prompt",
+        "title": "能量与科技"
+      },
+      {
+        "id": "prompt/creative-sound-design-impact",
+        "type": "prompt",
+        "title": "打击音效"
+      },
+      {
+        "id": "prompt/creative-sound-design-magic",
+        "type": "prompt",
+        "title": "魔法技能"
+      },
+      {
+        "id": "prompt/creative-sound-design-mechanism",
+        "type": "prompt",
+        "title": "机关启动"
+      }
+    ]
+  },
+  "声音·拟音": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-sound-foley-cloth",
+        "type": "prompt",
+        "title": "衣物运动"
+      },
+      {
+        "id": "prompt/creative-sound-foley-creature",
+        "type": "prompt",
+        "title": "生物动作拟音"
+      },
+      {
+        "id": "prompt/creative-sound-foley-door",
+        "type": "prompt",
+        "title": "门与开关"
+      },
+      {
+        "id": "prompt/creative-sound-foley-footsteps",
+        "type": "prompt",
+        "title": "脚步与地面"
+      },
+      {
+        "id": "prompt/creative-sound-foley-gear",
+        "type": "prompt",
+        "title": "装备与背包"
+      }
+    ]
+  },
+  "声音·空间与同步": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-sound-space-layers",
+        "type": "prompt",
+        "title": "音效分层方案"
+      },
+      {
+        "id": "prompt/creative-sound-space-loop-bed",
+        "type": "prompt",
+        "title": "环境声循环"
+      },
+      {
+        "id": "prompt/creative-sound-space-near-far",
+        "type": "prompt",
+        "title": "远近声层"
+      },
+      {
+        "id": "prompt/creative-sound-space-occlusion",
+        "type": "prompt",
+        "title": "遮挡与隔墙"
+      },
+      {
+        "id": "prompt/creative-sound-space-quiet",
+        "type": "prompt",
+        "title": "静默与留白"
+      }
+    ]
+  },
+  "故事·分镜": {
+    "counts": {
+      "skill": 0,
+      "prompt": 12,
+      "total": 12
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-story-board-axis",
+        "type": "prompt",
+        "title": "轴线与方向"
+      },
+      {
+        "id": "prompt/creative-story-board-blocking",
+        "type": "prompt",
+        "title": "场面调度"
+      },
+      {
+        "id": "prompt/creative-story-board-chase",
+        "type": "prompt",
+        "title": "追逐空间分镜"
+      },
+      {
+        "id": "prompt/creative-story-board-coverage",
+        "type": "prompt",
+        "title": "对话覆盖分镜"
+      },
+      {
+        "id": "prompt/creative-story-board-emotion",
+        "type": "prompt",
+        "title": "情绪与反应镜头"
+      }
+    ]
+  },
+  "故事·写作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 12,
+      "total": 12
+    },
+    "examples": [
+      {
+        "id": "prompt/creative-story-writing-adaptation",
+        "type": "prompt",
+        "title": "梗概转场景"
+      },
+      {
+        "id": "prompt/creative-story-writing-arc",
+        "type": "prompt",
+        "title": "人物弧光"
+      },
+      {
+        "id": "prompt/creative-story-writing-character",
+        "type": "prompt",
+        "title": "人物小传"
+      },
+      {
+        "id": "prompt/creative-story-writing-conflict",
+        "type": "prompt",
+        "title": "冲突升级"
+      },
+      {
+        "id": "prompt/creative-story-writing-dialogue",
+        "type": "prompt",
+        "title": "对白与潜台词"
+      }
+    ]
+  },
+  "Editing": {
+    "counts": {
+      "skill": 0,
+      "prompt": 7,
+      "total": 7
+    },
+    "examples": [
+      {
+        "id": "prompt/cross-cutting",
+        "type": "prompt",
+        "title": "横切"
+      },
+      {
+        "id": "prompt/cut-in",
+        "type": "prompt",
+        "title": "切入"
+      },
+      {
+        "id": "prompt/cutaway",
+        "type": "prompt",
+        "title": "剖面图"
+      },
+      {
+        "id": "prompt/dissolve",
+        "type": "prompt",
+        "title": "溶解"
+      },
+      {
+        "id": "prompt/fade-in-out",
+        "type": "prompt",
+        "title": "淡入/淡出"
+      }
+    ]
+  },
+  "全球·音乐传统": {
+    "counts": {
+      "skill": 0,
+      "prompt": 17,
+      "total": 17
+    },
+    "examples": [
+      {
+        "id": "prompt/culture-music-arabic-maqam",
+        "type": "prompt",
+        "title": "东地中海阿拉伯马卡姆（Maqam）"
+      },
+      {
+        "id": "prompt/culture-music-bahia-samba-roda",
+        "type": "prompt",
+        "title": "巴伊亚雷孔卡沃Samba de roda"
+      },
+      {
+        "id": "prompt/culture-music-balinese-gamelan",
+        "type": "prompt",
+        "title": "巴厘加美兰（Gamelan）"
+      },
+      {
+        "id": "prompt/culture-music-carnatic-raga",
+        "type": "prompt",
+        "title": "卡纳提克拉格（Raga）"
+      },
+      {
+        "id": "prompt/culture-music-carnatic-tala",
+        "type": "prompt",
+        "title": "卡纳提克塔拉（Tala）"
+      }
+    ]
+  },
+  "全球·语言与口音": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/culture-speech-cairene-arabic",
+        "type": "prompt",
+        "title": "开罗阿拉伯语音节与重音"
+      },
+      {
+        "id": "prompt/culture-speech-istanbul-turkish",
+        "type": "prompt",
+        "title": "伊斯坦布尔标准土耳其语发音"
+      },
+      {
+        "id": "prompt/culture-speech-mandarin-reference",
+        "type": "prompt",
+        "title": "台湾教学语料的华语发音核对"
+      },
+      {
+        "id": "prompt/culture-speech-rioplatense-spanish",
+        "type": "prompt",
+        "title": "拉普拉塔西班牙语发音语境"
+      },
+      {
+        "id": "prompt/culture-speech-scottish-english",
+        "type": "prompt",
+        "title": "苏格兰标准英语与Scots区分"
+      }
+    ]
+  },
+  "全球·音律与节奏": {
+    "counts": {
+      "skill": 0,
+      "prompt": 2,
+      "total": 2
+    },
+    "examples": [
+      {
+        "id": "prompt/culture-technique-microtonal",
+        "type": "prompt",
+        "title": "微分音与调律（Microtonal）"
+      },
+      {
+        "id": "prompt/culture-technique-polyrhythm",
+        "type": "prompt",
+        "title": "复节奏（Polyrhythm）"
+      }
+    ]
+  },
+  "全球·视觉工艺": {
+    "counts": {
+      "skill": 0,
+      "prompt": 9,
+      "total": 9
+    },
+    "examples": [
+      {
+        "id": "prompt/culture-visual-edo-kosode",
+        "type": "prompt",
+        "title": "江户小袖服饰与染织语境"
+      },
+      {
+        "id": "prompt/culture-visual-edo-woodblock",
+        "type": "prompt",
+        "title": "江户浮世绘木版印制语境"
+      },
+      {
+        "id": "prompt/culture-visual-hansan-mosi",
+        "type": "prompt",
+        "title": "韩山Mosi苎麻织造"
+      },
+      {
+        "id": "prompt/culture-visual-kente",
+        "type": "prompt",
+        "title": "加纳Kente织物与社区区分"
+      },
+      {
+        "id": "prompt/culture-visual-naskh",
+        "type": "prompt",
+        "title": "阿拉伯纳斯赫体书法（Naskh）"
+      }
+    ]
+  },
+  "胶片 Film Stocks": {
+    "counts": {
+      "skill": 0,
+      "prompt": 200,
+      "total": 200
+    },
+    "examples": [
+      {
+        "id": "prompt/film-1",
+        "type": "prompt",
+        "title": "Vision3 500T (5219/7219)"
+      },
+      {
+        "id": "prompt/film-10",
+        "type": "prompt",
+        "title": "Vision 500T (5279/7279)"
+      },
+      {
+        "id": "prompt/film-100",
+        "type": "prompt",
+        "title": "Royal Gold 100"
+      },
+      {
+        "id": "prompt/film-101",
+        "type": "prompt",
+        "title": "Royal Gold 400"
+      },
+      {
+        "id": "prompt/film-102",
+        "type": "prompt",
+        "title": "Supra 100/400/800"
+      }
+    ]
+  },
+  "专业·动画制作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-animation-anticipation-arcs",
+        "type": "prompt",
+        "title": "预备动作与弧线规划"
+      },
+      {
+        "id": "prompt/foundation-animation-blocking",
+        "type": "prompt",
+        "title": "Blocking关键姿态验收"
+      },
+      {
+        "id": "prompt/foundation-animation-overlap-squash",
+        "type": "prompt",
+        "title": "跟随、重叠与体积保持设计"
+      },
+      {
+        "id": "prompt/foundation-animation-polish",
+        "type": "prompt",
+        "title": "Polish表演与连续性复核"
+      },
+      {
+        "id": "prompt/foundation-animation-spline",
+        "type": "prompt",
+        "title": "Spline曲线与轨迹检查"
+      }
+    ]
+  },
+  "专业·3D资产": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-assets-asset-contract",
+        "type": "prompt",
+        "title": "3D资产尺度与交付合同"
+      },
+      {
+        "id": "prompt/foundation-assets-lod-collision",
+        "type": "prompt",
+        "title": "LOD与碰撞分层验收"
+      },
+      {
+        "id": "prompt/foundation-assets-pbr",
+        "type": "prompt",
+        "title": "PBR材质与贴图通道合同"
+      },
+      {
+        "id": "prompt/foundation-assets-retopology",
+        "type": "prompt",
+        "title": "高低模与重拓扑验收方案"
+      },
+      {
+        "id": "prompt/foundation-assets-rig-deform",
+        "type": "prompt",
+        "title": "绑定与形变资产验收"
+      }
+    ]
+  },
+  "专业·色彩与后期": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-color-aces",
+        "type": "prompt",
+        "title": "ACES项目配置与输出核验"
+      },
+      {
+        "id": "prompt/foundation-color-color-contract",
+        "type": "prompt",
+        "title": "色彩管理与交付空间合同"
+      },
+      {
+        "id": "prompt/foundation-color-hdr-sdr",
+        "type": "prompt",
+        "title": "SDR/HDR多目标交付规划"
+      },
+      {
+        "id": "prompt/foundation-color-key",
+        "type": "prompt",
+        "title": "抠像边缘与溢色处理方案"
+      },
+      {
+        "id": "prompt/foundation-color-lut-gamut",
+        "type": "prompt",
+        "title": "LUT用途与色域映射核验"
+      }
+    ]
+  },
+  "专业·设计与可视化": {
+    "counts": {
+      "skill": 0,
+      "prompt": 7,
+      "total": 7
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-design-commerce",
+        "type": "prompt",
+        "title": "电商信息层级与图文展示"
+      },
+      {
+        "id": "prompt/foundation-design-data-chart",
+        "type": "prompt",
+        "title": "信息图与数据图表核验"
+      },
+      {
+        "id": "prompt/foundation-design-layout-type",
+        "type": "prompt",
+        "title": "版式网格与字体层级方案"
+      },
+      {
+        "id": "prompt/foundation-design-poster-pack",
+        "type": "prompt",
+        "title": "海报与包装信息生产brief"
+      },
+      {
+        "id": "prompt/foundation-design-science",
+        "type": "prompt",
+        "title": "科学可视化与事实边界brief"
+      }
+    ]
+  },
+  "专业·视频与剪辑": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-editing-av-relation",
+        "type": "prompt",
+        "title": "声画关系与信息揭示设计"
+      },
+      {
+        "id": "prompt/foundation-editing-axis-eyeline",
+        "type": "prompt",
+        "title": "轴线与视线连续性检查"
+      },
+      {
+        "id": "prompt/foundation-editing-blocking-pace",
+        "type": "prompt",
+        "title": "镜头调度与节奏覆盖方案"
+      },
+      {
+        "id": "prompt/foundation-editing-match-action",
+        "type": "prompt",
+        "title": "动作匹配与连续剪辑台账"
+      },
+      {
+        "id": "prompt/foundation-editing-parallel-cross",
+        "type": "prompt",
+        "title": "平行与交叉剪辑结构方案"
+      }
+    ]
+  },
+  "专业·游戏系统": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-game-core-loop",
+        "type": "prompt",
+        "title": "玩家循环与反馈设计表"
+      },
+      {
+        "id": "prompt/foundation-game-economy",
+        "type": "prompt",
+        "title": "游戏经济与数值平衡试算"
+      },
+      {
+        "id": "prompt/foundation-game-level-pacing",
+        "type": "prompt",
+        "title": "任务、关卡与难度节奏方案"
+      },
+      {
+        "id": "prompt/foundation-game-onboarding",
+        "type": "prompt",
+        "title": "游戏引导与交互可用性测试"
+      },
+      {
+        "id": "prompt/foundation-game-prototype",
+        "type": "prompt",
+        "title": "游戏原型假设与验证计划"
+      }
+    ]
+  },
+  "专业·灯光基础": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-lighting-bounce",
+        "type": "prompt",
+        "title": "反射、吸收与负补光设计"
+      },
+      {
+        "id": "prompt/foundation-lighting-motivated",
+        "type": "prompt",
+        "title": "动机光与可见灯具协调"
+      },
+      {
+        "id": "prompt/foundation-lighting-polarization",
+        "type": "prompt",
+        "title": "偏振与镜面反射控制测试"
+      },
+      {
+        "id": "prompt/foundation-lighting-ratio",
+        "type": "prompt",
+        "title": "光比与曝光策略方案"
+      },
+      {
+        "id": "prompt/foundation-lighting-size-distance",
+        "type": "prompt",
+        "title": "光源尺寸与距离比较实验"
+      }
+    ]
+  },
+  "专业·音乐制作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 7,
+      "total": 7
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-music-harmony-voicing",
+        "type": "prompt",
+        "title": "和声、低音与声部进行方案"
+      },
+      {
+        "id": "prompt/foundation-music-interactive",
+        "type": "prompt",
+        "title": "交互音乐状态与转场规则"
+      },
+      {
+        "id": "prompt/foundation-music-meter-groove",
+        "type": "prompt",
+        "title": "拍号、速度与节奏型编曲brief"
+      },
+      {
+        "id": "prompt/foundation-music-motif",
+        "type": "prompt",
+        "title": "动机发展与主题变奏规划"
+      },
+      {
+        "id": "prompt/foundation-music-picture-cue",
+        "type": "prompt",
+        "title": "画面配乐与cue sheet规划"
+      }
+    ]
+  },
+  "专业·人声与数字人": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-performance-identity",
+        "type": "prompt",
+        "title": "数字人跨镜头身份连续性台账"
+      },
+      {
+        "id": "prompt/foundation-performance-lip-sync",
+        "type": "prompt",
+        "title": "数字人口型与语音对齐验收"
+      },
+      {
+        "id": "prompt/foundation-performance-multi-voice",
+        "type": "prompt",
+        "title": "多角色对白与距离感设计"
+      },
+      {
+        "id": "prompt/foundation-performance-performance-sync",
+        "type": "prompt",
+        "title": "数字人表情、目光与身体协同"
+      },
+      {
+        "id": "prompt/foundation-performance-pronunciation",
+        "type": "prompt",
+        "title": "发音、专名与重音词表"
+      }
+    ]
+  },
+  "专业·摄影任务": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-photography-architecture",
+        "type": "prompt",
+        "title": "建筑透视与尺度拍摄方案"
+      },
+      {
+        "id": "prompt/foundation-photography-documentary",
+        "type": "prompt",
+        "title": "纪实现场与真实关系拍摄brief"
+      },
+      {
+        "id": "prompt/foundation-photography-fashion",
+        "type": "prompt",
+        "title": "服装版型与面料展示方案"
+      },
+      {
+        "id": "prompt/foundation-photography-food",
+        "type": "prompt",
+        "title": "食品质感与食欲拍摄方案"
+      },
+      {
+        "id": "prompt/foundation-photography-interior",
+        "type": "prompt",
+        "title": "室内混合光与空间拍摄方案"
+      }
+    ]
+  },
+  "专业·声音制作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 7,
+      "total": 7
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-sound-ambisonics",
+        "type": "prompt",
+        "title": "Ambisonics布局与解码核验"
+      },
+      {
+        "id": "prompt/foundation-sound-cleanup-mix",
+        "type": "prompt",
+        "title": "降噪、EQ与动态处理诊断"
+      },
+      {
+        "id": "prompt/foundation-sound-convolution",
+        "type": "prompt",
+        "title": "卷积空间与干湿关系方案"
+      },
+      {
+        "id": "prompt/foundation-sound-delivery-loop",
+        "type": "prompt",
+        "title": "响度、真峰值与循环变体交付"
+      },
+      {
+        "id": "prompt/foundation-sound-dialogue-adr",
+        "type": "prompt",
+        "title": "对白剪辑与ADR准备方案"
+      }
+    ]
+  },
+  "专业·编剧与非虚构": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/foundation-writing-brand-ad",
+        "type": "prompt",
+        "title": "品牌广告主张与证据脚本"
+      },
+      {
+        "id": "prompt/foundation-writing-documentary-outline",
+        "type": "prompt",
+        "title": "纪录片论题与证据提纲"
+      },
+      {
+        "id": "prompt/foundation-writing-fact-ledger",
+        "type": "prompt",
+        "title": "事实、引文与版本核验台账"
+      },
+      {
+        "id": "prompt/foundation-writing-interview",
+        "type": "prompt",
+        "title": "非虚构访谈与追问提纲"
+      },
+      {
+        "id": "prompt/foundation-writing-product-explainer",
+        "type": "prompt",
+        "title": "产品解释与信息层级脚本"
+      }
+    ]
+  },
+  "游戏·动作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 10,
+      "total": 10
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g001",
+        "type": "prompt",
+        "title": "平台跳跃"
+      },
+      {
+        "id": "prompt/game-type-g002",
+        "type": "prompt",
+        "title": "精密平台跳跃"
+      },
+      {
+        "id": "prompt/game-type-g003",
+        "type": "prompt",
+        "title": "跑酷动作"
+      },
+      {
+        "id": "prompt/game-type-g004",
+        "type": "prompt",
+        "title": "无尽跑酷"
+      },
+      {
+        "id": "prompt/game-type-g005",
+        "type": "prompt",
+        "title": "清版动作"
+      }
+    ]
+  },
+  "游戏·射击": {
+    "counts": {
+      "skill": 0,
+      "prompt": 10,
+      "total": 10
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g011",
+        "type": "prompt",
+        "title": "第一人称射击"
+      },
+      {
+        "id": "prompt/game-type-g012",
+        "type": "prompt",
+        "title": "第三人称射击"
+      },
+      {
+        "id": "prompt/game-type-g013",
+        "type": "prompt",
+        "title": "战术射击"
+      },
+      {
+        "id": "prompt/game-type-g014",
+        "type": "prompt",
+        "title": "英雄射击"
+      },
+      {
+        "id": "prompt/game-type-g015",
+        "type": "prompt",
+        "title": "竞技场射击"
+      }
+    ]
+  },
+  "游戏·格斗": {
+    "counts": {
+      "skill": 0,
+      "prompt": 4,
+      "total": 4
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g021",
+        "type": "prompt",
+        "title": "二维格斗"
+      },
+      {
+        "id": "prompt/game-type-g022",
+        "type": "prompt",
+        "title": "三维格斗"
+      },
+      {
+        "id": "prompt/game-type-g023",
+        "type": "prompt",
+        "title": "平台格斗"
+      },
+      {
+        "id": "prompt/game-type-g024",
+        "type": "prompt",
+        "title": "三维场地格斗"
+      }
+    ]
+  },
+  "游戏·冒险": {
+    "counts": {
+      "skill": 0,
+      "prompt": 8,
+      "total": 8
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g025",
+        "type": "prompt",
+        "title": "动作冒险"
+      },
+      {
+        "id": "prompt/game-type-g026",
+        "type": "prompt",
+        "title": "点击式冒险"
+      },
+      {
+        "id": "prompt/game-type-g027",
+        "type": "prompt",
+        "title": "叙事冒险"
+      },
+      {
+        "id": "prompt/game-type-g028",
+        "type": "prompt",
+        "title": "探索冒险"
+      },
+      {
+        "id": "prompt/game-type-g029",
+        "type": "prompt",
+        "title": "推理侦探"
+      }
+    ]
+  },
+  "游戏·角色扮演": {
+    "counts": {
+      "skill": 0,
+      "prompt": 9,
+      "total": 9
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g033",
+        "type": "prompt",
+        "title": "动作角色扮演"
+      },
+      {
+        "id": "prompt/game-type-g034",
+        "type": "prompt",
+        "title": "回合制角色扮演"
+      },
+      {
+        "id": "prompt/game-type-g035",
+        "type": "prompt",
+        "title": "战棋角色扮演"
+      },
+      {
+        "id": "prompt/game-type-g036",
+        "type": "prompt",
+        "title": "电脑角色扮演"
+      },
+      {
+        "id": "prompt/game-type-g037",
+        "type": "prompt",
+        "title": "地下城探索RPG"
+      }
+    ]
+  },
+  "游戏·策略": {
+    "counts": {
+      "skill": 0,
+      "prompt": 11,
+      "total": 11
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g042",
+        "type": "prompt",
+        "title": "即时战略"
+      },
+      {
+        "id": "prompt/game-type-g043",
+        "type": "prompt",
+        "title": "回合制战略"
+      },
+      {
+        "id": "prompt/game-type-g044",
+        "type": "prompt",
+        "title": "4X战略"
+      },
+      {
+        "id": "prompt/game-type-g045",
+        "type": "prompt",
+        "title": "大战略"
+      },
+      {
+        "id": "prompt/game-type-g046",
+        "type": "prompt",
+        "title": "即时战术"
+      }
+    ]
+  },
+  "游戏·模拟与经营": {
+    "counts": {
+      "skill": 0,
+      "prompt": 11,
+      "total": 11
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g053",
+        "type": "prompt",
+        "title": "生活模拟"
+      },
+      {
+        "id": "prompt/game-type-g054",
+        "type": "prompt",
+        "title": "农场模拟"
+      },
+      {
+        "id": "prompt/game-type-g055",
+        "type": "prompt",
+        "title": "城市建造"
+      },
+      {
+        "id": "prompt/game-type-g056",
+        "type": "prompt",
+        "title": "殖民地模拟"
+      },
+      {
+        "id": "prompt/game-type-g057",
+        "type": "prompt",
+        "title": "商业经营模拟"
+      }
+    ]
+  },
+  "游戏·生存与生存竞技": {
+    "counts": {
+      "skill": 0,
+      "prompt": 4,
+      "total": 4
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g064",
+        "type": "prompt",
+        "title": "生存建造"
+      },
+      {
+        "id": "prompt/game-type-g065",
+        "type": "prompt",
+        "title": "生存沙盒"
+      },
+      {
+        "id": "prompt/game-type-g066",
+        "type": "prompt",
+        "title": "大逃杀"
+      },
+      {
+        "id": "prompt/game-type-g067",
+        "type": "prompt",
+        "title": "非对称多人对抗"
+      }
+    ]
+  },
+  "游戏·解谜": {
+    "counts": {
+      "skill": 0,
+      "prompt": 10,
+      "total": 10
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g068",
+        "type": "prompt",
+        "title": "逻辑解谜"
+      },
+      {
+        "id": "prompt/game-type-g069",
+        "type": "prompt",
+        "title": "物理解谜"
+      },
+      {
+        "id": "prompt/game-type-g070",
+        "type": "prompt",
+        "title": "解谜平台跳跃"
+      },
+      {
+        "id": "prompt/game-type-g071",
+        "type": "prompt",
+        "title": "推箱子"
+      },
+      {
+        "id": "prompt/game-type-g072",
+        "type": "prompt",
+        "title": "消除与配对"
+      }
+    ]
+  },
+  "游戏·体育与竞速": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g078",
+        "type": "prompt",
+        "title": "体育模拟"
+      },
+      {
+        "id": "prompt/game-type-g079",
+        "type": "prompt",
+        "title": "街机体育"
+      },
+      {
+        "id": "prompt/game-type-g080",
+        "type": "prompt",
+        "title": "体育经营"
+      },
+      {
+        "id": "prompt/game-type-g081",
+        "type": "prompt",
+        "title": "拟真赛车"
+      },
+      {
+        "id": "prompt/game-type-g082",
+        "type": "prompt",
+        "title": "街机赛车"
+      }
+    ]
+  },
+  "游戏·音乐、节奏与舞蹈": {
+    "counts": {
+      "skill": 0,
+      "prompt": 13,
+      "total": 13
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g084",
+        "type": "prompt",
+        "title": "轨道下落式音游"
+      },
+      {
+        "id": "prompt/game-type-g085",
+        "type": "prompt",
+        "title": "空间点击式音游"
+      },
+      {
+        "id": "prompt/game-type-g086",
+        "type": "prompt",
+        "title": "节奏小游戏合集"
+      },
+      {
+        "id": "prompt/game-type-g087",
+        "type": "prompt",
+        "title": "舞毯踏步音游"
+      },
+      {
+        "id": "prompt/game-type-g088",
+        "type": "prompt",
+        "title": "体感舞蹈游戏"
+      }
+    ]
+  },
+  "游戏·派对与社交": {
+    "counts": {
+      "skill": 0,
+      "prompt": 4,
+      "total": 4
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g097",
+        "type": "prompt",
+        "title": "派对小游戏合集"
+      },
+      {
+        "id": "prompt/game-type-g098",
+        "type": "prompt",
+        "title": "合作任务游戏"
+      },
+      {
+        "id": "prompt/game-type-g099",
+        "type": "prompt",
+        "title": "社交推理"
+      },
+      {
+        "id": "prompt/game-type-g100",
+        "type": "prompt",
+        "title": "知识问答"
+      }
+    ]
+  },
+  "游戏·叙事与关系": {
+    "counts": {
+      "skill": 0,
+      "prompt": 4,
+      "total": 4
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g101",
+        "type": "prompt",
+        "title": "视觉小说"
+      },
+      {
+        "id": "prompt/game-type-g102",
+        "type": "prompt",
+        "title": "恋爱模拟"
+      },
+      {
+        "id": "prompt/game-type-g103",
+        "type": "prompt",
+        "title": "互动小说"
+      },
+      {
+        "id": "prompt/game-type-g104",
+        "type": "prompt",
+        "title": "互动影视与戏剧"
+      }
+    ]
+  },
+  "游戏·休闲与规则玩法": {
+    "counts": {
+      "skill": 0,
+      "prompt": 4,
+      "total": 4
+    },
+    "examples": [
+      {
+        "id": "prompt/game-type-g105",
+        "type": "prompt",
+        "title": "放置与增量"
+      },
+      {
+        "id": "prompt/game-type-g106",
+        "type": "prompt",
+        "title": "街机分数挑战"
+      },
+      {
+        "id": "prompt/game-type-g107",
+        "type": "prompt",
+        "title": "数字桌游"
+      },
+      {
+        "id": "prompt/game-type-g108",
+        "type": "prompt",
+        "title": "舒适创作与整理"
+      }
+    ]
+  },
+  "数字人创作": {
+    "counts": {
+      "skill": 0,
+      "prompt": 10,
+      "total": 10
+    },
+    "examples": [
+      {
+        "id": "prompt/import-digital-1",
+        "type": "prompt",
+        "title": "面部三视图"
+      },
+      {
+        "id": "prompt/import-digital-13",
+        "type": "prompt",
+        "title": "三图融合街拍照片"
+      },
+      {
+        "id": "prompt/import-digital-14",
+        "type": "prompt",
+        "title": "三图融合街拍短片"
+      },
+      {
+        "id": "prompt/import-digital-15",
+        "type": "prompt",
+        "title": "参考音色朗读"
+      },
+      {
+        "id": "prompt/import-digital-16",
+        "type": "prompt",
+        "title": "角色动作迁移"
+      }
+    ]
+  },
+  "打斗": {
+    "counts": {
+      "skill": 0,
+      "prompt": 400,
+      "total": 400
+    },
+    "examples": [
+      {
+        "id": "prompt/import-feichi-008cca7aef7f2b2b",
+        "type": "prompt",
+        "title": "静立凝神"
+      },
+      {
+        "id": "prompt/import-feichi-01d02f96c24811e0",
+        "type": "prompt",
+        "title": "转身横扫"
+      },
+      {
+        "id": "prompt/import-feichi-0217f663bc91bce5",
+        "type": "prompt",
+        "title": "刺拳"
+      },
+      {
+        "id": "prompt/import-feichi-02a1f66294d79db7",
+        "type": "prompt",
+        "title": "起势"
+      },
+      {
+        "id": "prompt/import-feichi-02bf4657f9ea240d",
+        "type": "prompt",
+        "title": "收剑归元"
+      }
+    ]
+  },
+  "微表情": {
+    "counts": {
+      "skill": 0,
+      "prompt": 204,
+      "total": 204
+    },
+    "examples": [
+      {
+        "id": "prompt/import-feichi-018c77cbf403a9ea",
+        "type": "prompt",
+        "title": "目光变化"
+      },
+      {
+        "id": "prompt/import-feichi-02d3e25e5d9983a0",
+        "type": "prompt",
+        "title": "下巴抬起→双眼优先于脸部先看向镜头"
+      },
+      {
+        "id": "prompt/import-feichi-07cf7ff923ff97a8",
+        "type": "prompt",
+        "title": "冰冷，下定决心"
+      },
+      {
+        "id": "prompt/import-feichi-0e58c1dddc144617",
+        "type": "prompt",
+        "title": "坏笑/邪笑"
+      },
+      {
+        "id": "prompt/import-feichi-0f1898eab9c2fad2",
+        "type": "prompt",
+        "title": "本性暴露"
+      }
+    ]
+  },
+  "音乐·乐器技法": {
+    "counts": {
+      "skill": 0,
+      "prompt": 799,
+      "total": 799
+    },
+    "examples": [
+      {
+        "id": "prompt/import-music-003d2bafcacf3b45",
+        "type": "prompt",
+        "title": "长号 · 三吐"
+      },
+      {
+        "id": "prompt/import-music-00564fd3e63be099",
+        "type": "prompt",
+        "title": "小提琴"
+      },
+      {
+        "id": "prompt/import-music-0063964e78ac126b",
+        "type": "prompt",
+        "title": "合成器和弦"
+      },
+      {
+        "id": "prompt/import-music-00a27ac87ef7e379",
+        "type": "prompt",
+        "title": "圆号 · 咆哮音"
+      },
+      {
+        "id": "prompt/import-music-00fddbfdc4d21a98",
+        "type": "prompt",
+        "title": "唢呐"
+      }
+    ]
+  },
+  "音乐·人声": {
+    "counts": {
+      "skill": 0,
+      "prompt": 21,
+      "total": 21
+    },
+    "examples": [
+      {
+        "id": "prompt/import-music-0136a96c3a1cd096",
+        "type": "prompt",
+        "title": "中国戏腔"
+      },
+      {
+        "id": "prompt/import-music-093e63cd9af61ca0",
+        "type": "prompt",
+        "title": "约德尔唱法"
+      },
+      {
+        "id": "prompt/import-music-10c16bc37fc67442",
+        "type": "prompt",
+        "title": "浪漫的"
+      },
+      {
+        "id": "prompt/import-music-11b87ae2f8597e33",
+        "type": "prompt",
+        "title": "滑音"
+      },
+      {
+        "id": "prompt/import-music-16a3f09bf2407482",
+        "type": "prompt",
+        "title": "回声型跟唱"
+      }
+    ]
+  },
+  "音乐·曲风": {
+    "counts": {
+      "skill": 0,
+      "prompt": 273,
+      "total": 273
+    },
+    "examples": [
+      {
+        "id": "prompt/import-music-01a10e0283be7b79",
+        "type": "prompt",
+        "title": "新放克"
+      },
+      {
+        "id": "prompt/import-music-03a330a8c12f2375",
+        "type": "prompt",
+        "title": "配乐（一级标签）"
+      },
+      {
+        "id": "prompt/import-music-067939d73e1b8e3a",
+        "type": "prompt",
+        "title": "摇滚布鲁斯"
+      },
+      {
+        "id": "prompt/import-music-06b7b088b7209d20",
+        "type": "prompt",
+        "title": "古巴和声"
+      },
+      {
+        "id": "prompt/import-music-09db5ddfdc6625c1",
+        "type": "prompt",
+        "title": "传统民歌"
+      }
+    ]
+  },
+  "音乐·曲式结构": {
+    "counts": {
+      "skill": 0,
+      "prompt": 3,
+      "total": 3
+    },
+    "examples": [
+      {
+        "id": "prompt/import-music-0be533ba18bbc941",
+        "type": "prompt",
+        "title": "记忆点"
+      },
+      {
+        "id": "prompt/import-music-28b3067eabf07f73",
+        "type": "prompt",
+        "title": "衔接段"
+      },
+      {
+        "id": "prompt/import-music-31cc5b2d64602d90",
+        "type": "prompt",
+        "title": "再现部"
+      }
+    ]
+  },
+  "音乐·语言": {
+    "counts": {
+      "skill": 0,
+      "prompt": 6,
+      "total": 6
+    },
+    "examples": [
+      {
+        "id": "prompt/import-music-198befc93a0f9a72",
+        "type": "prompt",
+        "title": "阿拉伯语"
+      },
+      {
+        "id": "prompt/import-music-1a1ddf390bd544a6",
+        "type": "prompt",
+        "title": "德语"
+      },
+      {
+        "id": "prompt/import-music-228f97eac4ae22fa",
+        "type": "prompt",
+        "title": "泰语"
+      },
+      {
+        "id": "prompt/import-music-2b829becc51cf694",
+        "type": "prompt",
+        "title": "越南语"
+      },
+      {
+        "id": "prompt/import-music-3053ac2bbc8c9332",
+        "type": "prompt",
+        "title": "粤语"
+      }
+    ]
+  }
+}
